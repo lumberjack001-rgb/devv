@@ -1,0 +1,113 @@
+a:hover, a,button,li,input,select,textarea {
+	text-decoration: none;
+    transition: 0.3s ease-in-out;
+}
+button:focus{
+	outline: none;
+}
+.btn-check:focus+.btn, .btn:focus {
+    outline: 0;
+    box-shadow: none;
+}
+input:focus {
+	outline: none;
+	box-shadow: none;
+}
+
+img {
+	width: 100%;
+    max-width: 100%;
+	height: auto;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+}
+ul,li{list-style: none;}
+ul{margin: 0;padding: 0;}
+/* 
+==================================================
+- css for removing default button fron input[type: number]
+
+  Chrome, Safari, Edge, Opera
+
+==================================================
+*/
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+/* Firefox */
+input[type=number] {
+	-moz-appearance: textfield;
+}
+
+/* 
+==================================================
+- custom color variables 
+==================================================
+*/
+:root {
+    /* text colors  */
+      --text-white: #fff;
+      --heading-color:#000;
+      --text-color1:#129826;
+      --text-color2:#6B6B6B;
+      --text-color3:#FF8243;
+      --text-red:#E34427;
+      --btn-color:#fff;
+      --text-black:#000;
+
+  
+    /* font-weight  */
+      --weight-light: 300; 
+      --weight-regular: 400;
+      --weight-medium: 500;
+      --weight-semi-bold: 600;
+      --weight-bold: 700;
+      --weight-black: 900;
+  
+    /* background colors  */
+      --bg-body: #fff;
+      --bg-white: #fff;
+      --bg-color1:#129826;
+      --bg-color2:rgb(18, 152, 38, 0.30);
+      --bg-color3:#B8E0BE;
+      --bg-color4:#F3F3F3;
+      --bg-color5:#F6F6F6;
+      --bg-color6:#9FD5BB;
+      --bg-color7: #F9F9F9;
+      --bg-color8: #F0CF9F;
+      --bg-color9:#1D9B30;
+      --bg-red:#FF8243;
+      --bg-yellow:#FFB90A;
+      --bg-color-red:#E34427;
+      --bg-btn: #129826;
+      --bg-black:#040404;
+      --hover-bg:#000;
+      --input-bg:#F2F2F2;
+      --bg-transparent:transparent;
+
+      /* box shadows  */
+    --box-shadow: 0px 4px 4px 0 rgba(0, 0, 0, 0.25);
+    --box-shadow-inset:inset 0px 4px 4px 0 rgba(255, 255, 255, 0.25);
+    --box-shadow2:20px 29px 20px 0px #d2d2d2a8;
+    --box-shadow3: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    --btn-shadow: 6px 10px 6px 0px rgba(0, 0, 0, 0.25);
+    --btn-shadow2:-9px -12px 10px 0px #fffffff9;
+    --text-shadowinner:inset 0px 3px 3px rgb(0 0 0 / 25%);
+    --box--nnershadow:rgba(0, 0, 0, 0.20) 7px 12px 7px 0px inset;
+    --text-shadow:0px 3px 3px rgb(0 0 0 / 25%);
+    --text-shadow1:0px 5px 5px rgb(0 0 0 / 25%);
+    --text-shadow2: 0px 4px 4px  rgba(0, 0, 0, 0.25);
+    
+    /* box-radius  */
+    --box-radius:40px;
+    --small-radius:60px;
+    --small-radius-15:15px;
+    --small-radius-10: 10px;
+      
+  }
